@@ -36,9 +36,13 @@ Desenvolver a proposta de uma solução digital que facilite a conexão entre cl
 - Prototipagem de alta fidelidade.
 - UX/UI.
 
-## 👨‍💻 Minha participação
+## 👨‍💻 Minha contribuição
 
-Minha contribuição no projeto esteve concentrada na análise, definição e documentação dos requisitos funcionais e não funcionais do sistema.
+Minha participação neste projeto esteve concentrada na análise, definição e documentação dos requisitos funcionais e não funcionais do sistema.
+
+Durante o desenvolvimento acadêmico, contribuí para a identificação das necessidades dos usuários, especificação das funcionalidades e documentação dos requisitos que orientaram a proposta da solução.
+
+Essa experiência permitiu aplicar conhecimentos de Engenharia de Requisitos e Análise e Desenvolvimento de Sistemas.
 
 ## 🎨 Protótipo no Figma
 
